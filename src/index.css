@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  --bg-midnight: #080B1A;
+  --bg-indigo: #10152B;
+  --accent-blue: #4169FF;
+  --accent-cyan: #00D4FF;
+  --accent-purple: #8B5CF6;
+  --accent-violet: #A855F7;
+  --text-lavender: #C4B5FD;
+  --text-muted: #A5B4CF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: #080B1A;
+  color: #f1f5f9;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Futuristic subtle cyber grid background */
+.cyber-grid-bg {
+  background-color: #080B1A;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(65, 105, 255, 0.14), transparent 38%),
+    radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.14), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(0, 212, 255, 0.08), transparent 45%),
+    linear-gradient(rgba(165, 180, 207, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(165, 180, 207, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+/* Glassmorphism cards with subtle neon borders */
+.glass-card {
+  background: linear-gradient(145deg, rgba(16, 21, 43, 0.84), rgba(10, 14, 30, 0.92));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(99, 132, 255, 0.22);
+  box-shadow: 0 10px 35px -10px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-card-hover {
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 212, 255, 0.45);
+  box-shadow: 0 14px 40px -12px rgba(65, 105, 255, 0.35), 0 0 18px rgba(0, 212, 255, 0.12);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00D4FF 0%, #4169FF 45%, #A855F7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-neon {
+  background: linear-gradient(135deg, #4169FF 0%, #8B5CF6 60%, #A855F7 100%);
+  color: #ffffff;
+  font-weight: 600;
+  border: 1px solid rgba(196, 181, 253, 0.3);
+  box-shadow: 0 4px 20px -4px rgba(65, 105, 255, 0.6);
+  transition: all 0.2s ease;
+}
+
+.btn-neon:hover:not(:disabled) {
+  filter: brightness(1.1);
+  box-shadow: 0 6px 26px -2px rgba(0, 212, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+.btn-neon:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-ghost-neon {
+  background: rgba(16, 21, 43, 0.7);
+  border: 1px solid rgba(65, 105, 255, 0.32);
+  color: #C4B5FD;
+  transition: all 0.2s ease;
+}
+
+.btn-ghost-neon:hover:not(:disabled) {
+  border-color: #00D4FF;
+  color: #ffffff;
+  background: rgba(65, 105, 255, 0.16);
+}
+
+.input-cyber {
+  background: rgba(8, 11, 26, 0.85);
+  border: 1px solid rgba(165, 180, 207, 0.22);
+  color: #f8fafc;
+  border-radius: 0.75rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-cyber:focus {
+  outline: none;
+  border-color: #00D4FF;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15);
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080B1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(65, 105, 255, 0.38);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.6);
+}
+

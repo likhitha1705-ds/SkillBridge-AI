@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: skillbridge-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: OLLAMA_ENABLED
+        value: "false"
